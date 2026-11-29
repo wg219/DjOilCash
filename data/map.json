@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 12:45",
+ "updated": "2026-11-29 11:52",
  "counts": {
   "verified": 34,
   "candidate": 90,
@@ -1216,7 +1216,7 @@
    "tel": null,
    "prices": {
     "gasoline": 1823,
-    "diesel": 1835
+    "diesel": 1810
    },
    "status": "verified"
   },
@@ -1519,8 +1519,8 @@
    "brand": "SOL",
    "tel": null,
    "prices": {
-    "gasoline": 2079,
-    "diesel": 2079
+    "gasoline": 1979,
+    "diesel": 1979
    },
    "status": "verified"
   },
@@ -1904,7 +1904,7 @@
    "tel": null,
    "prices": {
     "gasoline": 1803,
-    "diesel": 1793
+    "diesel": 1784
    },
    "status": "verified"
   },
@@ -2064,8 +2064,8 @@
    "brand": "GSC",
    "tel": "042-584-0413",
    "prices": {
-    "gasoline": 1803,
-    "diesel": 1796
+    "gasoline": 1796,
+    "diesel": 1786
    },
    "status": "candidate"
   },
