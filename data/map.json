@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 11:52",
+ "updated": "2026-11-30 12:10",
  "counts": {
   "verified": 34,
   "candidate": 90,
@@ -714,7 +714,7 @@
    "brand": "SKE",
    "tel": "042-272-7171",
    "prices": {
-    "gasoline": 1829,
+    "gasoline": 1839,
     "diesel": 1828
    },
    "status": "candidate"
