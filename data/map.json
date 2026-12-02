@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01 19:26",
+ "updated": "2026-12-03 02:17",
  "counts": {
   "verified": 34,
-  "candidate": 90,
+  "candidate": 89,
   "ontong_candidates": 179,
-  "unmatched": 69,
+  "unmatched": 70,
   "detail_pending": 0
  },
  "stations": [
@@ -235,23 +235,6 @@
    "tel": "042-622-7025",
    "prices": {
     "lpg": 1164
-   },
-   "status": "candidate"
-  },
-  {
-   "id": "A0014006",
-   "name": "대전개인택시동대전충전소",
-   "opinet_name": "대전개인택시동대전충전소",
-   "ontong_name": "(주)대전개인택시 동대전충전소",
-   "addr": "대전 대덕구 대전로 1108 (오정동)",
-   "gu": "대덕구",
-   "lat": 36.35323,
-   "lng": 127.415694,
-   "lpg": true,
-   "brand": "GSC",
-   "tel": "042-626-6460",
-   "prices": {
-    "lpg": 1150
    },
    "status": "candidate"
   },
@@ -839,7 +822,7 @@
    "brand": "SOL",
    "tel": "042-487-7090",
    "prices": {
-    "gasoline": 1823,
+    "gasoline": 1819,
     "diesel": 1810
    },
    "status": "candidate"
@@ -1108,8 +1091,8 @@
    "brand": "SOL",
    "tel": "042-545-2227",
    "prices": {
-    "gasoline": 1858,
-    "diesel": 1838
+    "gasoline": 1838,
+    "diesel": 1818
    },
    "status": "candidate"
   },
@@ -1179,7 +1162,7 @@
    "brand": "GSC",
    "tel": "042-483-5760",
    "prices": {
-    "gasoline": 1820,
+    "gasoline": 1814,
     "diesel": 1810
    },
    "status": "candidate"
@@ -1904,7 +1887,7 @@
    "tel": null,
    "prices": {
     "gasoline": 1803,
-    "diesel": 1784
+    "diesel": 1793
    },
    "status": "verified"
   },
@@ -2457,6 +2440,11 @@
   {
    "name": "주식회사 연정 에스에스주유소",
    "addr": "대전광역시 대덕구 한밭대로 1020 (오정동)",
+   "gu": "대덕구"
+  },
+  {
+   "name": "(주)대전개인택시 동대전충전소",
+   "addr": "대전광역시 대덕구 대전로 1108 (오정동)",
    "gu": "대덕구"
   },
   {
