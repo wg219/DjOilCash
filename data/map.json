@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 02:17",
+ "updated": "2026-12-04 06:23",
  "counts": {
   "verified": 34,
   "candidate": 89,
@@ -679,8 +679,8 @@
    "brand": "SOL",
    "tel": "042-282-5189",
    "prices": {
-    "gasoline": 1802,
-    "diesel": 1790
+    "gasoline": 1798,
+    "diesel": 1788
    },
    "status": "candidate"
   },
@@ -697,7 +697,7 @@
    "brand": "SKE",
    "tel": "042-272-7171",
    "prices": {
-    "gasoline": 1839,
+    "gasoline": 1829,
     "diesel": 1828
    },
    "status": "candidate"
@@ -1002,8 +1002,8 @@
    "brand": "HDO",
    "tel": null,
    "prices": {
-    "gasoline": 1837,
-    "diesel": 1817
+    "gasoline": 1827,
+    "diesel": 1807
    },
    "status": "verified"
   },
@@ -1091,8 +1091,8 @@
    "brand": "SOL",
    "tel": "042-545-2227",
    "prices": {
-    "gasoline": 1838,
-    "diesel": 1818
+    "gasoline": 1858,
+    "diesel": 1838
    },
    "status": "candidate"
   },
@@ -2047,8 +2047,8 @@
    "brand": "GSC",
    "tel": "042-584-0413",
    "prices": {
-    "gasoline": 1817,
-    "diesel": 1799
+    "gasoline": 1813,
+    "diesel": 1796
    },
    "status": "candidate"
   },
