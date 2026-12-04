@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 06:23",
+ "updated": "2026-12-04 19:57",
  "counts": {
   "verified": 34,
   "candidate": 89,
@@ -554,8 +554,8 @@
    "brand": "SKE",
    "tel": "042-283-5151",
    "prices": {
-    "gasoline": 1802,
-    "diesel": 1790
+    "gasoline": 1798,
+    "diesel": 1788
    },
    "status": "candidate"
   },
@@ -697,7 +697,7 @@
    "brand": "SKE",
    "tel": "042-272-7171",
    "prices": {
-    "gasoline": 1829,
+    "gasoline": 1839,
     "diesel": 1828
    },
    "status": "candidate"
@@ -822,7 +822,7 @@
    "brand": "SOL",
    "tel": "042-487-7090",
    "prices": {
-    "gasoline": 1819,
+    "gasoline": 1815,
     "diesel": 1810
    },
    "status": "candidate"
@@ -1198,7 +1198,7 @@
    "brand": "RTO",
    "tel": null,
    "prices": {
-    "gasoline": 1823,
+    "gasoline": 1809,
     "diesel": 1810
    },
    "status": "verified"
@@ -2136,8 +2136,8 @@
    "brand": "SOL",
    "tel": "042-272-6100",
    "prices": {
-    "gasoline": 1798,
-    "diesel": 1788
+    "gasoline": 1797,
+    "diesel": 1787
    },
    "status": "candidate"
   },
