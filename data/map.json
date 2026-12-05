@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 19:57",
+ "updated": "2026-12-05 12:22",
  "counts": {
   "verified": 34,
   "candidate": 89,
@@ -1020,8 +1020,8 @@
    "brand": "SKE",
    "tel": null,
    "prices": {
-    "gasoline": 1829,
-    "diesel": 1819
+    "gasoline": 2199,
+    "diesel": 2199
    },
    "status": "verified"
   },
@@ -2047,8 +2047,8 @@
    "brand": "GSC",
    "tel": "042-584-0413",
    "prices": {
-    "gasoline": 1813,
-    "diesel": 1796
+    "gasoline": 1811,
+    "diesel": 1791
    },
    "status": "candidate"
   },
