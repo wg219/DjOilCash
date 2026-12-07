@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 11:59",
+ "updated": "2026-12-07 12:01",
  "counts": {
   "verified": 34,
   "candidate": 89,
@@ -626,7 +626,7 @@
    "tel": "042-273-1998",
    "prices": {
     "gasoline": 1829,
-    "diesel": 1839
+    "diesel": 1829
    },
    "status": "candidate"
   },
@@ -2047,8 +2047,8 @@
    "brand": "GSC",
    "tel": "042-584-0413",
    "prices": {
-    "gasoline": 1794,
-    "diesel": 1784
+    "gasoline": 1807,
+    "diesel": 1797
    },
    "status": "candidate"
   },
