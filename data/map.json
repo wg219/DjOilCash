@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 12:01",
+ "updated": "2026-12-08 16:28",
  "counts": {
   "verified": 34,
   "candidate": 89,
@@ -625,7 +625,7 @@
    "brand": "HDO",
    "tel": "042-273-1998",
    "prices": {
-    "gasoline": 1829,
+    "gasoline": 1809,
     "diesel": 1829
    },
    "status": "candidate"
@@ -680,7 +680,7 @@
    "tel": "042-282-5189",
    "prices": {
     "gasoline": 1797,
-    "diesel": 1787
+    "diesel": 1786
    },
    "status": "candidate"
   },
@@ -858,7 +858,7 @@
    "brand": "GSC",
    "tel": "042-587-5189",
    "prices": {
-    "gasoline": 1807,
+    "gasoline": 1797,
     "diesel": 1799
    },
    "status": "candidate"
@@ -930,7 +930,7 @@
    "brand": "GSC",
    "tel": "042-586-5102",
    "prices": {
-    "gasoline": 1807,
+    "gasoline": 1797,
     "diesel": 1795
    },
    "status": "candidate"
@@ -1430,7 +1430,7 @@
    "brand": "SKE",
    "tel": "042-867-5189",
    "prices": {
-    "gasoline": 1813,
+    "gasoline": 1809,
     "diesel": 1807
    },
    "status": "candidate"
@@ -2047,8 +2047,8 @@
    "brand": "GSC",
    "tel": "042-584-0413",
    "prices": {
-    "gasoline": 1807,
-    "diesel": 1797
+    "gasoline": 1803,
+    "diesel": 1791
    },
    "status": "candidate"
   },
