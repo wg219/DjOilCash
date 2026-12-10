@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 15:29",
+ "updated": "2026-12-10 19:11",
  "counts": {
   "verified": 34,
   "candidate": 89,
@@ -930,7 +930,7 @@
    "brand": "GSC",
    "tel": "042-586-5102",
    "prices": {
-    "gasoline": 1797,
+    "gasoline": 1807,
     "diesel": 1795
    },
    "status": "candidate"
@@ -1091,8 +1091,8 @@
    "brand": "SOL",
    "tel": "042-545-2227",
    "prices": {
-    "gasoline": 1838,
-    "diesel": 1818
+    "gasoline": 1858,
+    "diesel": 1838
    },
    "status": "candidate"
   },
@@ -1994,7 +1994,7 @@
    "brand": "HDO",
    "tel": "042-256-0238",
    "prices": {
-    "gasoline": 1804,
+    "gasoline": 1797,
     "diesel": 1794
    },
    "status": "candidate"
@@ -2047,8 +2047,8 @@
    "brand": "GSC",
    "tel": "042-584-0413",
    "prices": {
-    "gasoline": 1803,
-    "diesel": 1791
+    "gasoline": 1843,
+    "diesel": 1833
    },
    "status": "candidate"
   },
