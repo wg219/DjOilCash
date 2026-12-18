@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 11:05",
+ "updated": "2026-12-18 10:15",
  "counts": {
   "verified": 34,
   "candidate": 89,
@@ -358,7 +358,7 @@
    "tel": "042-932-7888",
    "prices": {
     "gasoline": 1784,
-    "diesel": 1799
+    "diesel": 1772
    },
    "status": "candidate"
   },
@@ -465,8 +465,8 @@
    "brand": "ETC",
    "tel": "042-933-1346",
    "prices": {
-    "gasoline": 1785,
-    "diesel": 1772
+    "gasoline": 1779,
+    "diesel": 1768
    },
    "status": "candidate"
   },
@@ -643,8 +643,8 @@
    "brand": "HDO",
    "tel": "042-626-3333",
    "prices": {
-    "gasoline": 1799,
-    "diesel": 1789
+    "gasoline": 1789,
+    "diesel": 1779
    },
    "status": "candidate"
   },
@@ -679,8 +679,8 @@
    "brand": "SOL",
    "tel": "042-282-5189",
    "prices": {
-    "gasoline": 1789,
-    "diesel": 1786
+    "gasoline": 1786,
+    "diesel": 1776
    },
    "status": "candidate"
   },
@@ -768,8 +768,8 @@
    "brand": "HDO",
    "tel": "042-533-6045",
    "prices": {
-    "gasoline": 1773,
-    "diesel": 1773
+    "gasoline": 1766,
+    "diesel": 1756
    },
    "status": "candidate"
   },
@@ -858,8 +858,8 @@
    "brand": "GSC",
    "tel": "042-587-5189",
    "prices": {
-    "gasoline": 1786,
-    "diesel": 1786
+    "gasoline": 1772,
+    "diesel": 1779
    },
    "status": "candidate"
   },
@@ -930,8 +930,8 @@
    "brand": "GSC",
    "tel": "042-586-5102",
    "prices": {
-    "gasoline": 1786,
-    "diesel": 1774
+    "gasoline": 1772,
+    "diesel": 1772
    },
    "status": "candidate"
   },
@@ -948,8 +948,8 @@
    "brand": "SKE",
    "tel": null,
    "prices": {
-    "gasoline": 1773,
-    "diesel": 1773
+    "gasoline": 1766,
+    "diesel": 1756
    },
    "status": "verified"
   },
@@ -966,8 +966,8 @@
    "brand": "SOL",
    "tel": "042-522-3764",
    "prices": {
-    "gasoline": 1772,
-    "diesel": 1772
+    "gasoline": 1766,
+    "diesel": 1756
    },
    "status": "candidate"
   },
@@ -1020,8 +1020,8 @@
    "brand": "SKE",
    "tel": null,
    "prices": {
-    "gasoline": 2199,
-    "diesel": 2199
+    "gasoline": 1799,
+    "diesel": 1789
    },
    "status": "verified"
   },
@@ -1091,8 +1091,8 @@
    "brand": "SOL",
    "tel": "042-545-2227",
    "prices": {
-    "gasoline": 1817,
-    "diesel": 1807
+    "gasoline": 1797,
+    "diesel": 1787
    },
    "status": "candidate"
   },
@@ -1162,8 +1162,8 @@
    "brand": "GSC",
    "tel": "042-483-5760",
    "prices": {
-    "gasoline": 1784,
-    "diesel": 1784
+    "gasoline": 1774,
+    "diesel": 1774
    },
    "status": "candidate"
   },
@@ -1180,8 +1180,8 @@
    "brand": "RTO",
    "tel": null,
    "prices": {
-    "gasoline": 1797,
-    "diesel": 1793
+    "gasoline": 1793,
+    "diesel": 1788
    },
    "status": "verified"
   },
@@ -1484,8 +1484,8 @@
    "brand": "HDO",
    "tel": null,
    "prices": {
-    "gasoline": 1782,
-    "diesel": 1782
+    "gasoline": 1779,
+    "diesel": 1779
    },
    "status": "candidate"
   },
@@ -1994,8 +1994,8 @@
    "brand": "HDO",
    "tel": "042-256-0238",
    "prices": {
-    "gasoline": 1778,
-    "diesel": 1780
+    "gasoline": 1772,
+    "diesel": 1772
    },
    "status": "candidate"
   },
@@ -2136,8 +2136,8 @@
    "brand": "SOL",
    "tel": "042-272-6100",
    "prices": {
-    "gasoline": 1787,
-    "diesel": 1776
+    "gasoline": 1776,
+    "diesel": 1766
    },
    "status": "candidate"
   },
