@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 10:03",
+ "updated": "2026-12-20 09:32",
  "counts": {
   "verified": 34,
   "candidate": 89,
@@ -286,8 +286,8 @@
    "brand": "SOL",
    "tel": "042-346-1208",
    "prices": {
-    "gasoline": 1785,
-    "diesel": 1773
+    "gasoline": 1779,
+    "diesel": 1769
    },
    "status": "candidate"
   },
@@ -322,8 +322,8 @@
    "brand": "SOL",
    "tel": "042-934-5188",
    "prices": {
-    "gasoline": 1785,
-    "diesel": 1773
+    "gasoline": 1779,
+    "diesel": 1769
    },
    "status": "candidate"
   },
@@ -375,8 +375,7 @@
    "brand": "RTO",
    "tel": "042-932-3000",
    "prices": {
-    "gasoline": 1784,
-    "diesel": 1772
+    "gasoline": 1784
    },
    "status": "candidate"
   },
@@ -411,8 +410,8 @@
    "brand": "SOL",
    "tel": "042-936-0068",
    "prices": {
-    "gasoline": 1785,
-    "diesel": 1773
+    "gasoline": 1779,
+    "diesel": 1769
    },
    "status": "candidate"
   },
@@ -447,8 +446,8 @@
    "brand": "SKE",
    "tel": "042-628-1496",
    "prices": {
-    "gasoline": 1785,
-    "diesel": 1773
+    "gasoline": 1779,
+    "diesel": 1769
    },
    "status": "candidate"
   },
@@ -661,8 +660,8 @@
    "brand": "SKE",
    "tel": "042-673-8880",
    "prices": {
-    "gasoline": 1779,
-    "diesel": 1774
+    "gasoline": 1775,
+    "diesel": 1765
    },
    "status": "candidate"
   },
@@ -698,7 +697,7 @@
    "tel": "042-272-7171",
    "prices": {
     "gasoline": 1819,
-    "diesel": 1788
+    "diesel": 1818
    },
    "status": "candidate"
   },
@@ -822,8 +821,8 @@
    "brand": "SOL",
    "tel": "042-487-7090",
    "prices": {
-    "gasoline": 1780,
-    "diesel": 1779
+    "gasoline": 1772,
+    "diesel": 1775
    },
    "status": "candidate"
   },
@@ -876,8 +875,8 @@
    "brand": "HDO",
    "tel": "042-583-5182",
    "prices": {
-    "gasoline": 1772,
-    "diesel": 1772
+    "gasoline": 1765,
+    "diesel": 1765
    },
    "status": "candidate"
   },
@@ -1234,7 +1233,7 @@
    "brand": "GSC",
    "tel": null,
    "prices": {
-    "gasoline": 1899,
+    "gasoline": 1879,
     "diesel": 1873
    },
    "status": "verified"
@@ -1430,8 +1429,8 @@
    "brand": "SKE",
    "tel": "042-867-5189",
    "prices": {
-    "gasoline": 1782,
-    "diesel": 1782
+    "gasoline": 1779,
+    "diesel": 1779
    },
    "status": "candidate"
   },
@@ -2047,8 +2046,8 @@
    "brand": "GSC",
    "tel": "042-584-0413",
    "prices": {
-    "gasoline": 1793,
-    "diesel": 1793
+    "gasoline": 1783,
+    "diesel": 1783
    },
    "status": "candidate"
   },
