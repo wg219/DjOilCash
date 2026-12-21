@@ -6,7 +6,7 @@
 data/cashback_excluded.json 으로 저장한다. 지도는 이 목록에 없는 온통대전 가맹 주유소를 캐시백 적립 주유소로 본다.
 사용법: python scripts/build_candidates.py
 """
-import json, os, re, sys
+import json, os, re, sys, time
 from datetime import datetime, timedelta, timezone
 import urllib.request
 
@@ -20,15 +20,17 @@ EXCL_URL = "https://cdn.nmcs.co.kr/zdata/merchant/{d}/daejeon_market_list.html"
 KST = timezone(timedelta(hours=9))
 
 
-def get_json(url):
-    for attempt in range(3):
+def get_json(url, attempts=4):
+    # 대전시 서버가 가끔 몇 분씩 응답하지 않는다. 간격을 늘려 가며 다시 시도한다.
+    for attempt in range(attempts):
         try:
             with urllib.request.urlopen(url, timeout=90) as r:
                 return json.loads(r.read().decode("utf-8"))
         except Exception as e:
-            if attempt == 2:
+            if attempt == attempts - 1:
                 raise
             print("  재시도:", e)
+            time.sleep(30 * (attempt + 1))
 
 
 def fetch_excluded():
@@ -77,12 +79,17 @@ def main():
         print("::warning::캐시백 제외 목록을 받지 못했습니다. 기존 data/cashback_excluded.json 을 그대로 씁니다.")
 
     rows, page, items = 10000, 1, []
-    while True:
-        body = get_json(URL.format(page=page, rows=rows))["response"]["body"]
-        items += body["items"]
-        if page * rows >= int(body["totalCnt"]):
-            break
-        page += 1
+    try:
+        while True:
+            body = get_json(URL.format(page=page, rows=rows))["response"]["body"]
+            items += body["items"]
+            if page * rows >= int(body["totalCnt"]):
+                break
+            page += 1
+    except Exception as e:
+        # 대전시 서버 장애는 흔하고 저절로 풀린다. 실패 메일을 보내지 않고 기존 후보 목록을 그대로 둔다.
+        print(f"::warning::대전시 온통대전 API 응답이 없어 기존 data/ontong_candidates.json 을 그대로 둡니다 ({e})")
+        return
     seen, out = set(), []
     for i in items:
         name, addr = (i.get("mrhst_nm") or "").strip(), (i.get("adres") or "").strip()

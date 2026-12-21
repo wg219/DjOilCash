@@ -49,6 +49,16 @@ def ontong_candidates():
     return [i for i in items if GAS_NAME.search(i.get("mrhst_nm", ""))], len(items)
 
 
+def saved_ontong_candidates():
+    """대전시 API가 안 될 때, build_candidates.py가 저장해 둔 data/ontong_candidates.json 을 쓴다."""
+    path = os.path.join(DATA, "ontong_candidates.json")
+    if not os.path.exists(path):
+        return None
+    saved = json.load(open(path, encoding="utf-8"))
+    cands = [{"mrhst_nm": c["name"], "adres": c.get("addr") or "", "se": c.get("gu")} for c in saved["candidates"]]
+    return cands, saved.get("total_merchants", 0)
+
+
 # ---------- 오피넷 ----------
 def get_json(url):
     for attempt in range(3):
@@ -131,7 +141,14 @@ def main():
         sys.exit("OPINET_API_KEY 환경변수(또는 첫 번째 인자)에 오피넷 인증키를 넣어 주세요.")
     os.makedirs(DATA, exist_ok=True)
 
-    cands, ontong_total = ontong_candidates()
+    try:
+        cands, ontong_total = ontong_candidates()
+    except Exception as e:
+        saved = saved_ontong_candidates()
+        if not saved:
+            raise
+        print(f"::warning::대전시 온통대전 API 응답이 없어 저장된 후보 목록을 씁니다 ({e})")
+        cands, ontong_total = saved
     print(f"온통대전 가맹점 {ontong_total}곳 중 주유소·충전소 후보 {len(cands)}곳")
 
     scanned = scan_prices(key)
