@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 09:32",
+ "updated": "2026-12-21 09:56",
  "counts": {
   "verified": 34,
   "candidate": 89,
@@ -375,7 +375,8 @@
    "brand": "RTO",
    "tel": "042-932-3000",
    "prices": {
-    "gasoline": 1784
+    "gasoline": 1778,
+    "diesel": 1767
    },
    "status": "candidate"
   },
@@ -393,7 +394,7 @@
    "tel": "042-710-0609",
    "prices": {
     "gasoline": 1779,
-    "diesel": 1769
+    "diesel": 1768
    },
    "status": "candidate"
   },
@@ -429,7 +430,7 @@
    "tel": "042-621-5185",
    "prices": {
     "gasoline": 1779,
-    "diesel": 1794
+    "diesel": 1768
    },
    "status": "candidate"
   },
@@ -499,8 +500,8 @@
    "brand": "SOL",
    "tel": "042-638-4255",
    "prices": {
-    "gasoline": 1785,
-    "diesel": 1785
+    "gasoline": 1779,
+    "diesel": 1779
    },
    "status": "candidate"
   },
@@ -589,8 +590,8 @@
    "brand": "SOL",
    "tel": "042-632-3838",
    "prices": {
-    "gasoline": 1795,
-    "diesel": 1790
+    "gasoline": 1790,
+    "diesel": 1785
    },
    "status": "candidate"
   },
@@ -697,7 +698,7 @@
    "tel": "042-272-7171",
    "prices": {
     "gasoline": 1819,
-    "diesel": 1818
+    "diesel": 1808
    },
    "status": "candidate"
   },
@@ -947,8 +948,8 @@
    "brand": "SKE",
    "tel": null,
    "prices": {
-    "gasoline": 1766,
-    "diesel": 1756
+    "gasoline": 1765,
+    "diesel": 1755
    },
    "status": "verified"
   },
@@ -965,8 +966,8 @@
    "brand": "SOL",
    "tel": "042-522-3764",
    "prices": {
-    "gasoline": 1766,
-    "diesel": 1756
+    "gasoline": 1765,
+    "diesel": 1755
    },
    "status": "candidate"
   },
@@ -1726,7 +1727,7 @@
    "tel": "042-825-3351",
    "prices": {
     "gasoline": 1782,
-    "diesel": 1799
+    "diesel": 1782
    },
    "status": "candidate"
   },
@@ -1867,8 +1868,8 @@
    "brand": "SKE",
    "tel": null,
    "prices": {
-    "gasoline": 1782,
-    "diesel": 1782
+    "gasoline": 1779,
+    "diesel": 1779
    },
    "status": "verified"
   },
@@ -2099,8 +2100,8 @@
    "brand": "SKE",
    "tel": "042-274-5189",
    "prices": {
-    "gasoline": 1798,
-    "diesel": 1789
+    "gasoline": 1778,
+    "diesel": 1768
    },
    "status": "candidate"
   },
