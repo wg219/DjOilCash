@@ -6,7 +6,7 @@
 data/cashback_excluded.json 으로 저장한다. 지도는 이 목록에 없는 온통대전 가맹 주유소를 캐시백 적립 주유소로 본다.
 사용법: python scripts/build_candidates.py
 """
-import json, os, re, sys
+import json, os, re, sys, time
 from datetime import datetime, timedelta, timezone
 import urllib.request
 
@@ -18,17 +18,36 @@ NOT_GAS = re.compile(r"수소|교통카드|전기차|충전기")  # 수소버스
 # 매년 4월 1일 가맹점 매출 등급을 다시 매기며, 그 전날 날짜 폴더에 새 목록을 올린다(2026년: 20260331).
 EXCL_URL = "https://cdn.nmcs.co.kr/zdata/merchant/{d}/daejeon_market_list.html"
 KST = timezone(timedelta(hours=9))
+CAND_PATH = os.path.join(ROOT, "data", "ontong_candidates.json")
+# 대전시 빅데이터 API가 가끔 몇 분씩 연결을 안 받는다. 그동안은 기존 후보 파일을 쓰고,
+# 이 일수보다 오래 못 받았을 때만 실패로 알린다.
+STALE_DAYS = 3
+RETRY_WAITS = [20, 40, 60, 90]  # 시도 사이 대기(초). 총 5번 시도
 
 
 def get_json(url):
-    for attempt in range(3):
+    for attempt in range(len(RETRY_WAITS) + 1):
         try:
-            with urllib.request.urlopen(url, timeout=90) as r:
+            with urllib.request.urlopen(url, timeout=60) as r:
                 return json.loads(r.read().decode("utf-8"))
         except Exception as e:
-            if attempt == 2:
+            if attempt == len(RETRY_WAITS):
                 raise
-            print("  재시도:", e)
+            print(f"  재시도 {attempt + 1} ({RETRY_WAITS[attempt]}초 뒤):", e)
+            time.sleep(RETRY_WAITS[attempt])
+
+
+def keep_old_candidates(err):
+    """온통대전 API를 못 받았을 때: 기존 파일이 최근 것이면 경고만 남기고 성공으로 끝낸다."""
+    try:
+        old = json.load(open(CAND_PATH, encoding="utf-8"))
+        updated = datetime.strptime(old["updated"], "%Y-%m-%d %H:%M").replace(tzinfo=KST)
+    except Exception:
+        sys.exit(f"온통대전 API 연결 실패({err}), 기존 후보 파일도 없습니다.")
+    age = datetime.now(KST) - updated
+    if age > timedelta(days=STALE_DAYS):
+        sys.exit(f"온통대전 API를 {age.days}일째 못 받았습니다({err}). 마지막 갱신 {old['updated']}")
+    print(f"::warning::온통대전 API 연결 실패({err}). 기존 후보 파일({old['updated']})을 그대로 씁니다.")
 
 
 def fetch_excluded():
@@ -77,12 +96,16 @@ def main():
         print("::warning::캐시백 제외 목록을 받지 못했습니다. 기존 data/cashback_excluded.json 을 그대로 씁니다.")
 
     rows, page, items = 10000, 1, []
-    while True:
-        body = get_json(URL.format(page=page, rows=rows))["response"]["body"]
-        items += body["items"]
-        if page * rows >= int(body["totalCnt"]):
-            break
-        page += 1
+    try:
+        while True:
+            body = get_json(URL.format(page=page, rows=rows))["response"]["body"]
+            items += body["items"]
+            if page * rows >= int(body["totalCnt"]):
+                break
+            page += 1
+    except Exception as e:
+        keep_old_candidates(e)
+        return
     seen, out = set(), []
     for i in items:
         name, addr = (i.get("mrhst_nm") or "").strip(), (i.get("adres") or "").strip()
@@ -99,7 +122,7 @@ def main():
     result = {"updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
               "total_merchants": len(items), "counts": counts, "candidates": out}
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
-    json.dump(result, open(os.path.join(ROOT, "data", "ontong_candidates.json"), "w", encoding="utf-8"),
+    json.dump(result, open(CAND_PATH, "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     print(f"가맹점 {len(items)}곳 중 주유소·충전소 후보 {len(out)}곳:", counts)
 

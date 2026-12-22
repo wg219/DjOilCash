@@ -38,4 +38,5 @@ jobs:
           git add data
           git diff --staged --quiet && exit 0
           git commit -m "자동 갱신: 주유소 목록·가격 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git pull --rebase
           git push

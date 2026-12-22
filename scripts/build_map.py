@@ -40,13 +40,36 @@ MAX_DETAIL_CALLS = int(os.environ.get("MAX_DETAIL_CALLS", "80"))
 # ---------- 온통대전 ----------
 def ontong_candidates():
     rows, page, items = 10000, 1, []
-    while True:
-        body = get_json(ONTONG_URL.format(page=page, rows=rows))["response"]["body"]
-        items += body["items"]
-        if page * rows >= int(body["totalCnt"]):
-            break
-        page += 1
+    try:
+        while True:
+            body = None
+            for wait in (30, 60, None):  # 대전시 API가 잠깐 끊기는 일이 있어 두 번 더 기다려 본다
+                try:
+                    body = get_json(ONTONG_URL.format(page=page, rows=rows))["response"]["body"]
+                    break
+                except Exception as e:
+                    if wait is None:
+                        raise
+                    print(f"  온통대전 API 재시도 ({wait}초 뒤):", e)
+                    time.sleep(wait)
+            items += body["items"]
+            if page * rows >= int(body["totalCnt"]):
+                break
+            page += 1
+    except Exception as e:
+        return ontong_from_file(e)
     return [i for i in items if GAS_NAME.search(i.get("mrhst_nm", ""))], len(items)
+
+
+def ontong_from_file(err):
+    """API 연결이 안 되면 build_candidates.py가 저장해 둔 data/ontong_candidates.json을 쓴다."""
+    path = os.path.join(DATA, "ontong_candidates.json")
+    if not os.path.exists(path):
+        raise RuntimeError(f"온통대전 API 연결 실패, 후보 파일도 없음: {err}")
+    saved = json.load(open(path, encoding="utf-8"))
+    print(f"::warning::온통대전 API 연결 실패({err}). 저장된 후보 목록({saved.get('updated')})을 씁니다.")
+    cands = [{"mrhst_nm": c["name"], "adres": c["addr"], "se": c["gu"]} for c in saved["candidates"]]
+    return cands, saved.get("total_merchants", 0)
 
 
 # ---------- 오피넷 ----------
