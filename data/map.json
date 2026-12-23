@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 12:03",
+ "updated": "2026-12-23 10:59",
  "counts": {
   "verified": 34,
   "candidate": 89,
@@ -21,7 +21,7 @@
    "brand": "HDO",
    "tel": "042-633-8757",
    "prices": {
-    "gasoline": 1775,
+    "gasoline": 1774,
     "diesel": 1765
    },
    "status": "candidate"
@@ -57,7 +57,7 @@
    "tel": "042-635-1587",
    "prices": {
     "gasoline": 1774,
-    "diesel": 1773
+    "diesel": 1759
    },
    "status": "candidate"
   },
@@ -554,8 +554,8 @@
    "brand": "SKE",
    "tel": "042-283-5151",
    "prices": {
-    "gasoline": 1779,
-    "diesel": 1775
+    "gasoline": 1776,
+    "diesel": 1769
    },
    "status": "candidate"
   },
@@ -572,8 +572,8 @@
    "brand": "HDO",
    "tel": "042-637-5566",
    "prices": {
-    "gasoline": 1855,
-    "diesel": 1855
+    "gasoline": 1798,
+    "diesel": 1798
    },
    "status": "candidate"
   },
@@ -590,7 +590,7 @@
    "brand": "SOL",
    "tel": "042-632-3838",
    "prices": {
-    "gasoline": 1790,
+    "gasoline": 1785,
     "diesel": 1785
    },
    "status": "candidate"
@@ -679,8 +679,8 @@
    "brand": "SOL",
    "tel": "042-282-5189",
    "prices": {
-    "gasoline": 1779,
-    "diesel": 1775
+    "gasoline": 1776,
+    "diesel": 1769
    },
    "status": "candidate"
   },
@@ -876,7 +876,7 @@
    "brand": "HDO",
    "tel": "042-583-5182",
    "prices": {
-    "gasoline": 1765,
+    "gasoline": 1764,
     "diesel": 1765
    },
    "status": "candidate"
@@ -1091,8 +1091,8 @@
    "brand": "SOL",
    "tel": "042-545-2227",
    "prices": {
-    "gasoline": 1782,
-    "diesel": 1782
+    "gasoline": 1762,
+    "diesel": 1762
    },
    "status": "candidate"
   },
@@ -1180,8 +1180,8 @@
    "brand": "RTO",
    "tel": null,
    "prices": {
-    "gasoline": 1793,
-    "diesel": 1788
+    "gasoline": 1785,
+    "diesel": 1780
    },
    "status": "verified"
   },
@@ -1217,7 +1217,7 @@
    "tel": null,
    "prices": {
     "gasoline": 1797,
-    "diesel": 1769
+    "diesel": 1755
    },
    "status": "verified"
   },
@@ -1608,8 +1608,8 @@
    "brand": "SOL",
    "tel": "042-825-0020",
    "prices": {
-    "gasoline": 1789,
-    "diesel": 1789
+    "gasoline": 1784,
+    "diesel": 1779
    },
    "status": "verified"
   },
@@ -1886,8 +1886,8 @@
    "brand": "SKE",
    "tel": null,
    "prices": {
-    "gasoline": 1777,
-    "diesel": 1776
+    "gasoline": 1774,
+    "diesel": 1765
    },
    "status": "verified"
   },
