@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25 11:13",
+ "updated": "2026-12-26 11:03",
  "counts": {
   "verified": 34,
-  "candidate": 89,
+  "candidate": 88,
   "ontong_candidates": 179,
-  "unmatched": 70,
+  "unmatched": 71,
   "detail_pending": 0
  },
  "stations": [
@@ -363,24 +363,6 @@
    "status": "candidate"
   },
   {
-   "id": "A0013779",
-   "name": "신탄진알뜰주유소",
-   "opinet_name": "신탄진알뜰주유소",
-   "ontong_name": "하이오일(주)신탄진주유소",
-   "addr": "대전 대덕구 대덕대로1527번길 374",
-   "gu": "대덕구",
-   "lat": 36.453378,
-   "lng": 127.428411,
-   "lpg": false,
-   "brand": "RTO",
-   "tel": "042-932-3000",
-   "prices": {
-    "gasoline": 1778,
-    "diesel": 1767
-   },
-   "status": "candidate"
-  },
-  {
    "id": "A0013952",
    "name": "와동셀프주유소 ㈜에스에이치에너지",
    "opinet_name": "와동셀프주유소 ㈜에스에이치에너지",
@@ -430,7 +412,7 @@
    "tel": "042-621-5185",
    "prices": {
     "gasoline": 1775,
-    "diesel": 1768
+    "diesel": 1765
    },
    "status": "candidate"
   },
@@ -859,7 +841,7 @@
    "tel": "042-587-5189",
    "prices": {
     "gasoline": 1764,
-    "diesel": 1769
+    "diesel": 1759
    },
    "status": "candidate"
   },
@@ -876,8 +858,8 @@
    "brand": "HDO",
    "tel": "042-583-5182",
    "prices": {
-    "gasoline": 1764,
-    "diesel": 1765
+    "gasoline": 1762,
+    "diesel": 1753
    },
    "status": "candidate"
   },
@@ -966,8 +948,8 @@
    "brand": "SOL",
    "tel": "042-522-3764",
    "prices": {
-    "gasoline": 1763,
-    "diesel": 1754
+    "gasoline": 1762,
+    "diesel": 1753
    },
    "status": "candidate"
   },
@@ -1217,7 +1199,7 @@
    "tel": null,
    "prices": {
     "gasoline": 1797,
-    "diesel": 1754
+    "diesel": 1753
    },
    "status": "verified"
   },
@@ -1448,8 +1430,8 @@
    "brand": "HDO",
    "tel": "042-825-2452",
    "prices": {
-    "gasoline": 1779,
-    "diesel": 1779
+    "gasoline": 1774,
+    "diesel": 1769
    },
    "status": "candidate"
   },
@@ -1484,8 +1466,8 @@
    "brand": "HDO",
    "tel": null,
    "prices": {
-    "gasoline": 1779,
-    "diesel": 1779
+    "gasoline": 1774,
+    "diesel": 1769
    },
    "status": "candidate"
   },
@@ -1761,8 +1743,8 @@
    "brand": "HDO",
    "tel": "042-825-6696",
    "prices": {
-    "gasoline": 1779,
-    "diesel": 1779
+    "gasoline": 1774,
+    "diesel": 1769
    },
    "status": "candidate"
   },
@@ -1886,7 +1868,7 @@
    "brand": "SKE",
    "tel": null,
    "prices": {
-    "gasoline": 1774,
+    "gasoline": 1769,
     "diesel": 1765
    },
    "status": "verified"
@@ -1941,7 +1923,7 @@
    "tel": "042-825-6266",
    "prices": {
     "gasoline": 1795,
-    "diesel": 1795
+    "diesel": 1740
    },
    "status": "verified"
   },
@@ -2475,6 +2457,11 @@
   {
    "name": "중리셀프주유소",
    "addr": "대전광역시 대덕구 한밭대로 1186 (중리동)",
+   "gu": "대덕구"
+  },
+  {
+   "name": "하이오일(주)신탄진주유소",
+   "addr": "대전광역시 대덕구 대덕대로1527번길 374, 1층 (신탄진동)",
    "gu": "대덕구"
   },
   {
