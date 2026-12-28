@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27 10:13",
+ "updated": "2026-12-28 10:58",
  "counts": {
   "verified": 34,
-  "candidate": 88,
+  "candidate": 89,
   "ontong_candidates": 179,
-  "unmatched": 71,
+  "unmatched": 70,
   "detail_pending": 0
  },
  "stations": [
@@ -270,6 +270,24 @@
    "tel": "042-932-6460",
    "prices": {
     "lpg": 1073
+   },
+   "status": "candidate"
+  },
+  {
+   "id": "A0016637",
+   "name": "성찬셀프주유소",
+   "opinet_name": "성찬셀프주유소",
+   "ontong_name": "성찬셀프주유소",
+   "addr": "대전 대덕구 신탄진로 764 (신탄진동)",
+   "gu": "대덕구",
+   "lat": 36.445603,
+   "lng": 127.429829,
+   "lpg": false,
+   "brand": "SOL",
+   "tel": "042-346-1208",
+   "prices": {
+    "gasoline": 1779,
+    "diesel": 1769
    },
    "status": "candidate"
   },
@@ -643,8 +661,8 @@
    "brand": "SKE",
    "tel": "042-673-8880",
    "prices": {
-    "gasoline": 1774,
-    "diesel": 1764
+    "gasoline": 1773,
+    "diesel": 1763
    },
    "status": "candidate"
   },
@@ -680,7 +698,7 @@
    "tel": "042-272-7171",
    "prices": {
     "gasoline": 1798,
-    "diesel": 1798
+    "diesel": 1768
    },
    "status": "candidate"
   },
@@ -750,8 +768,8 @@
    "brand": "HDO",
    "tel": "042-533-6045",
    "prices": {
-    "gasoline": 1762,
-    "diesel": 1753
+    "gasoline": 1761,
+    "diesel": 1752
    },
    "status": "candidate"
   },
@@ -876,8 +894,8 @@
    "brand": "GSC",
    "tel": null,
    "prices": {
-    "gasoline": 1869,
-    "diesel": 1869
+    "gasoline": 1799,
+    "diesel": 1799
    },
    "status": "verified"
   },
@@ -912,8 +930,8 @@
    "brand": "GSC",
    "tel": "042-586-5102",
    "prices": {
-    "gasoline": 1764,
-    "diesel": 1764
+    "gasoline": 1762,
+    "diesel": 1753
    },
    "status": "candidate"
   },
@@ -930,8 +948,8 @@
    "brand": "SKE",
    "tel": null,
    "prices": {
-    "gasoline": 1765,
-    "diesel": 1755
+    "gasoline": 1761,
+    "diesel": 1752
    },
    "status": "verified"
   },
@@ -948,8 +966,8 @@
    "brand": "SOL",
    "tel": "042-522-3764",
    "prices": {
-    "gasoline": 1762,
-    "diesel": 1753
+    "gasoline": 1761,
+    "diesel": 1752
    },
    "status": "candidate"
   },
@@ -1850,7 +1868,7 @@
    "brand": "SKE",
    "tel": null,
    "prices": {
-    "gasoline": 1788,
+    "gasoline": 1779,
     "diesel": 1779
    },
    "status": "verified"
@@ -2118,8 +2136,8 @@
    "brand": "SOL",
    "tel": "042-272-6100",
    "prices": {
-    "gasoline": 1776,
-    "diesel": 1766
+    "gasoline": 1772,
+    "diesel": 1762
    },
    "status": "candidate"
   },
@@ -2457,11 +2475,6 @@
   {
    "name": "중리셀프주유소",
    "addr": "대전광역시 대덕구 한밭대로 1186 (중리동)",
-   "gu": "대덕구"
-  },
-  {
-   "name": "성찬셀프주유소",
-   "addr": "대전광역시 대덕구 신탄진로 764 (신탄진동)",
    "gu": "대덕구"
   },
   {
