@@ -20,8 +20,9 @@ EXCL_URL = "https://cdn.nmcs.co.kr/zdata/merchant/{d}/daejeon_market_list.html"
 KST = timezone(timedelta(hours=9))
 CAND_PATH = os.path.join(ROOT, "data", "ontong_candidates.json")
 # 대전시 빅데이터 API가 가끔 몇 분씩 연결을 안 받는다. 그동안은 기존 후보 파일을 쓰고,
-# 이 일수보다 오래 못 받았을 때만 실패로 알린다.
-STALE_DAYS = 3
+# 이 일수보다 오래 못 받았을 때만 실패로 알린다. 가맹점 목록은 몇 달째 그대로(38,052곳)이고,
+# 2026-12-29~31처럼 GitHub Actions에서 며칠 연속 접속이 안 되는 일이 있어 넉넉히 둔다.
+STALE_DAYS = 30
 RETRY_WAITS = [20, 40, 60, 90]  # 시도 사이 대기(초). 총 5번 시도
 
 
