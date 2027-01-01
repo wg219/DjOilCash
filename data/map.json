@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 11:22",
+ "updated": "2027-01-01 11:40",
  "counts": {
   "verified": 34,
   "candidate": 89,
@@ -39,7 +39,7 @@
    "brand": "SKG",
    "tel": "042-638-0671",
    "prices": {
-    "lpg": 1164
+    "lpg": 1144
    },
    "status": "candidate"
   },
@@ -363,24 +363,6 @@
    "status": "candidate"
   },
   {
-   "id": "A0013779",
-   "name": "신탄진알뜰주유소",
-   "opinet_name": "신탄진알뜰주유소",
-   "ontong_name": "하이오일(주)신탄진주유소",
-   "addr": "대전 대덕구 대덕대로1527번길 374",
-   "gu": "대덕구",
-   "lat": 36.453378,
-   "lng": 127.428411,
-   "lpg": false,
-   "brand": "RTO",
-   "tel": "042-932-3000",
-   "prices": {
-    "gasoline": 1778,
-    "diesel": 1767
-   },
-   "status": "candidate"
-  },
-  {
    "id": "A0013952",
    "name": "와동셀프주유소 ㈜에스에이치에너지",
    "opinet_name": "와동셀프주유소 ㈜에스에이치에너지",
@@ -447,7 +429,7 @@
    "brand": "SKE",
    "tel": "042-628-1496",
    "prices": {
-    "gasoline": 1775,
+    "gasoline": 1772,
     "diesel": 1765
    },
    "status": "candidate"
@@ -465,8 +447,8 @@
    "brand": "ETC",
    "tel": "042-933-1346",
    "prices": {
-    "gasoline": 1779,
-    "diesel": 1768
+    "gasoline": 1772,
+    "diesel": 1765
    },
    "status": "candidate"
   },
@@ -500,7 +482,7 @@
    "brand": "SOL",
    "tel": "042-638-4255",
    "prices": {
-    "gasoline": 1779,
+    "gasoline": 1769,
     "diesel": 1769
    },
    "status": "candidate"
@@ -524,6 +506,23 @@
    "status": "candidate"
   },
   {
+   "id": "A0014006",
+   "name": "행복에너지충전소(동대전점)",
+   "opinet_name": "행복에너지충전소(동대전점)",
+   "ontong_name": "(주)대전개인택시 동대전충전소",
+   "addr": "대전 대덕구 대전로 1108 (오정동)",
+   "gu": "대덕구",
+   "lat": 36.35323,
+   "lng": 127.415694,
+   "lpg": true,
+   "brand": "GSC",
+   "tel": "042-626-6460",
+   "prices": {
+    "lpg": 1079
+   },
+   "status": "candidate"
+  },
+  {
    "id": "A0016817",
    "name": "현대오일뱅크㈜직영 4공단주유소",
    "opinet_name": "현대오일뱅크㈜직영 4공단주유소",
@@ -536,7 +535,7 @@
    "brand": "HDO",
    "tel": "042-935-6051",
    "prices": {
-    "gasoline": 1805,
+    "gasoline": 1781,
     "diesel": 1799
    },
    "status": "candidate"
@@ -661,7 +660,7 @@
    "brand": "SKE",
    "tel": "042-673-8880",
    "prices": {
-    "gasoline": 1771,
+    "gasoline": 1764,
     "diesel": 1762
    },
    "status": "candidate"
@@ -858,7 +857,7 @@
    "brand": "GSC",
    "tel": "042-587-5189",
    "prices": {
-    "gasoline": 1764,
+    "gasoline": 1758,
     "diesel": 1769
    },
    "status": "candidate"
@@ -1020,8 +1019,8 @@
    "brand": "SKE",
    "tel": null,
    "prices": {
-    "gasoline": 2199,
-    "diesel": 2199
+    "gasoline": 1799,
+    "diesel": 1789
    },
    "status": "verified"
   },
@@ -1216,7 +1215,7 @@
    "brand": "HDO",
    "tel": null,
    "prices": {
-    "gasoline": 1797,
+    "gasoline": 1767,
     "diesel": 1753
    },
    "status": "verified"
@@ -1358,7 +1357,7 @@
    "brand": "HDO",
    "tel": "042-477-5182",
    "prices": {
-    "gasoline": 1798,
+    "gasoline": 1778,
     "diesel": 1789
    },
    "status": "candidate"
@@ -1376,7 +1375,7 @@
    "brand": "HDO",
    "tel": "042-826-5191",
    "prices": {
-    "gasoline": 1791,
+    "gasoline": 1774,
     "diesel": 1786
    },
    "status": "candidate"
@@ -1394,7 +1393,7 @@
    "brand": "HDO",
    "tel": "042-935-4064",
    "prices": {
-    "gasoline": 1796,
+    "gasoline": 1778,
     "diesel": 1789
    },
    "status": "candidate"
@@ -1412,7 +1411,7 @@
    "brand": "HDO",
    "tel": "042-862-5189",
    "prices": {
-    "gasoline": 1791,
+    "gasoline": 1774,
     "diesel": 1786
    },
    "status": "candidate"
@@ -1448,7 +1447,7 @@
    "brand": "HDO",
    "tel": "042-825-2452",
    "prices": {
-    "gasoline": 1774,
+    "gasoline": 1764,
     "diesel": 1769
    },
    "status": "candidate"
@@ -1466,7 +1465,7 @@
    "brand": "HDO",
    "tel": "042-825-5123",
    "prices": {
-    "gasoline": 1774,
+    "gasoline": 1764,
     "diesel": 1765
    },
    "status": "candidate"
@@ -1484,7 +1483,7 @@
    "brand": "HDO",
    "tel": null,
    "prices": {
-    "gasoline": 1774,
+    "gasoline": 1764,
     "diesel": 1769
    },
    "status": "candidate"
@@ -1556,7 +1555,7 @@
    "brand": "SKE",
    "tel": null,
    "prices": {
-    "gasoline": 1796,
+    "gasoline": 1778,
     "diesel": 1788
    },
    "status": "verified"
@@ -1761,7 +1760,7 @@
    "brand": "HDO",
    "tel": "042-825-6696",
    "prices": {
-    "gasoline": 1774,
+    "gasoline": 1764,
     "diesel": 1769
    },
    "status": "candidate"
@@ -1868,7 +1867,7 @@
    "brand": "SKE",
    "tel": null,
    "prices": {
-    "gasoline": 1774,
+    "gasoline": 1760,
     "diesel": 1769
    },
    "status": "verified"
@@ -1976,7 +1975,7 @@
    "brand": "HDO",
    "tel": "042-222-8788",
    "prices": {
-    "gasoline": 1796,
+    "gasoline": 1778,
     "diesel": 1789
    },
    "status": "candidate"
@@ -2047,8 +2046,8 @@
    "brand": "GSC",
    "tel": "042-584-0413",
    "prices": {
-    "gasoline": 1791,
-    "diesel": 1791
+    "gasoline": 1781,
+    "diesel": 1781
    },
    "status": "candidate"
   },
@@ -2118,7 +2117,7 @@
    "brand": "HDO",
    "tel": null,
    "prices": {
-    "gasoline": 1772,
+    "gasoline": 1762,
     "diesel": 1772
    },
    "status": "candidate"
@@ -2198,11 +2197,6 @@
  ],
  "unmatched": [
   {
-   "name": "(주)대전개인택시 동대전충전소",
-   "addr": "대전광역시 대덕구 대전로 1108 (오정동)",
-   "gu": "대덕구"
-  },
-  {
    "name": "GS칼텍스 한솔주유소",
    "addr": "대전광역시 대덕구 한밭대로 1036 (오정동)",
    "gu": "대덕구"
@@ -2240,6 +2234,11 @@
   {
    "name": "지에스칼텍스(주)톨게이트주유소",
    "addr": "대전광역시 대덕구 동서대로 1762 (비래동)",
+   "gu": "대덕구"
+  },
+  {
+   "name": "하이오일(주)신탄진주유소",
+   "addr": "대전광역시 대덕구 대덕대로1527번길 374, 1층 (신탄진동)",
    "gu": "대덕구"
   },
   {
